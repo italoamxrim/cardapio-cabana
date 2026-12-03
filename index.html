@@ -90,6 +90,12 @@ footer b{color:var(--cream)}
 @media (max-width:560px){.steps{gap:8px}.steps div{padding:12px 10px;font-size:12px}.steps b{font-size:13px}.hero{min-height:380px}.vbtns{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<script>
+window.__errs=[];
+window.onerror=function(msg,src,line,col){var b=document.getElementById("err");var s="Erro: "+msg+" (linha "+line+":"+col+")";if(b){b.style.display="block";b.textContent+=s+"\n"}else{window.__errs.push(s)}};
+document.addEventListener("DOMContentLoaded",function(){var b=document.getElementById("err");if(b&&window.__errs.length){b.style.display="block";b.textContent+=window.__errs.join("\n")}
+setTimeout(function(){if(!document.querySelector(".item")&&b){b.style.display="block";b.textContent+="Os pratos não carregaram. Navegador: "+navigator.userAgent}},4000)});
+</script>
 </head>
 <body>
 
@@ -124,7 +130,7 @@ footer b{color:var(--cream)}
 
 <footer><div class="wrap f">
   <div><b>Cabana do Lago</b><br>Bar &amp; Petiscaria · Happy hour · Futebol no telão<br>Av. Joaquim Martarolli, 795 · Hortolândia</div>
-  <div><a href="https://www.instagram.com/cabanadolago.oficial/">@cabanadolago.oficial</a><br>Cardápio 3D por <b>Impulso Digital</b></div>
+  <div><a href="https://www.instagram.com/cabanadolago.oficial/">@cabanadolago.oficial</a><br>Cardápio 3D por <b>Impulso Digital</b> · <span style="opacity:.6">v3</span></div>
 </div></footer>
 <div class="demo">DEMONSTRAÇÃO · Impulso Digital</div>
 <div id="err" style="display:none;position:fixed;left:10px;right:10px;bottom:52px;z-index:60;background:#3b0d12;border:1px solid #e0313f;color:#ffd7db;font:12px/1.4 monospace;padding:10px;border-radius:10px;white-space:pre-wrap"></div>
